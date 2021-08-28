@@ -3,3 +3,5 @@ Learning might be quite stressful if you're not certain where to search for what
 Here I will be organizing some of these "basic" concepts that came to my attention during my own studies. 
 
 I hope that helps. 
+
+* [Git](https://github.com/caroldaniel/caroldaniel/wiki/Git)
