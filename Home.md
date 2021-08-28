@@ -4,4 +4,4 @@ Here I will be organizing some of these "basic" concepts that came to my attenti
 
 I hope that helps. 
 
-* [Git](https://github.com/caroldaniel/caroldaniel/wiki/Git)
+* [**Git**](https://github.com/caroldaniel/caroldaniel/wiki/Git)
